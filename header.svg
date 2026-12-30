@@ -166,6 +166,6 @@
     <text x="322" class="role" y="228" fill="#f0f6fc" font-size="35" font-weight="700">Swift developer</text>
     <text x="322" class="details" y="266" fill="#8b949e" font-size="19">Earth</text>
     <text x="404" class="details" y="266" fill="#c9d1d9" font-size="19">@amiryzat</text>
-    <text x="968" class="details" y="266" text-anchor="end" fill="#8b949e" font-size="16">Swift / Kotlin / HTML</text>
+    <text x="968" class="details" y="266" text-anchor="end" fill="#8b949e" font-size="16">Swift / Kotlin / Python</text>
   </g>
 </svg>
