@@ -1,3 +1,6 @@
 <p align="center">
-  <img src="./header.svg" width="100%" alt="amiryzat — Swift developer · Earth · Swift, Kotlin, HTML">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./header.svg">
+    <img src="./header.gif" width="100%" alt="amiryzat — Swift developer · Earth · Swift, Kotlin, HTML">
+  </picture>
 </p>
